@@ -18,8 +18,8 @@ We are [Determinate Systems](https://determinate.systems).
 We regularly write about what we're working on; here are some recent blog posts:
 
 
-- [Using Grafana to visualize OpenTelemetry traces emitted by Determinate Nix](https://determinate.systems/blog/determinate-nix-opentelemetry-grafana/) (2 days ago)
-- [Determinate Systems is moving to post-quantum cryptography](https://determinate.systems/blog/accelerating-post-quantum-cryptography/) (6 days ago)
+- [Using Grafana to visualize OpenTelemetry traces emitted by Determinate Nix](https://determinate.systems/blog/determinate-nix-opentelemetry-grafana/) (3 days ago)
+- [Determinate Systems is moving to post-quantum cryptography](https://determinate.systems/blog/accelerating-post-quantum-cryptography/) (1 week ago)
 - [Nix and Determinate are a better foundation for keeping your systems secure](https://determinate.systems/blog/nix-secure-foundation/) (1 month ago)
 - [Changelog: an important security fix, nix top, faster garbage collection, parallel instantiation, and more](https://determinate.systems/blog/changelog-determinate-nix-3-24-1/) (1 month ago)
 - [Emergency Legacy Extension now available for NixOS 25.05](https://determinate.systems/blog/emergency-legacy-extension-for-nixos-25-05/) (1 month ago)
