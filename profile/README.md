@@ -18,8 +18,8 @@ We are [Determinate Systems](https://determinate.systems).
 We regularly write about what we're working on; here are some recent blog posts:
 
 
-- [Changelog: faster evaluation and garbage collection, a tarball cache in SQLite, and more](https://determinate.systems/blog/changelog-determinate-nix-3-24-5/) (today)
-- [Using Grafana to visualize OpenTelemetry traces emitted by Determinate Nix](https://determinate.systems/blog/determinate-nix-opentelemetry-grafana/) (3 days ago)
+- [Changelog: faster evaluation and garbage collection, a tarball cache in SQLite, and more](https://determinate.systems/blog/changelog-determinate-nix-3-24-5/) (1 day ago)
+- [Using Grafana to visualize OpenTelemetry traces emitted by Determinate Nix](https://determinate.systems/blog/determinate-nix-opentelemetry-grafana/) (4 days ago)
 - [Determinate Systems is moving to post-quantum cryptography](https://determinate.systems/blog/accelerating-post-quantum-cryptography/) (1 week ago)
 - [Nix and Determinate are a better foundation for keeping your systems secure](https://determinate.systems/blog/nix-secure-foundation/) (1 month ago)
 - [Changelog: an important security fix, nix top, faster garbage collection, parallel instantiation, and more](https://determinate.systems/blog/changelog-determinate-nix-3-24-1/) (1 month ago)
