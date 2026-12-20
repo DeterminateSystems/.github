@@ -18,7 +18,7 @@ We are [Determinate Systems](https://determinate.systems).
 We regularly write about what we're working on; here are some recent blog posts:
 
 
-- [Post-quantum signatures are now stable in Determinate Nix](https://determinate.systems/blog/determinate-nix-cnsa-stable/) (3 days ago)
+- [Post-quantum signatures are now stable in Determinate Nix](https://determinate.systems/blog/determinate-nix-cnsa-stable/) (4 days ago)
 - [Changelog: faster evaluation and garbage collection, a tarball cache in SQLite, and more](https://determinate.systems/blog/changelog-determinate-nix-3-24-5/) (1 week ago)
 - [Using Grafana to visualize OpenTelemetry traces emitted by Determinate Nix](https://determinate.systems/blog/determinate-nix-opentelemetry-grafana/) (1 week ago)
 - [Determinate Systems is moving to post-quantum cryptography](https://determinate.systems/blog/accelerating-post-quantum-cryptography/) (2 weeks ago)
